@@ -1,0 +1,107 @@
+S:\dbProject2.0\dbProject2.0\bin\Debug\dbProject2.0.exe.config
+S:\dbProject2.0\dbProject2.0\bin\Debug\dbProject2.0.exe
+S:\dbProject2.0\dbProject2.0\bin\Debug\dbProject2.0.pdb
+S:\dbProject2.0\dbProject2.0\obj\Debug\dbProject2.0.csproj.AssemblyReference.cache
+S:\dbProject2.0\dbProject2.0\obj\Debug\dbProject2._0.Form1.resources
+S:\dbProject2.0\dbProject2.0\obj\Debug\dbProject2._0.Properties.Resources.resources
+S:\dbProject2.0\dbProject2.0\obj\Debug\dbProject2.0.csproj.GenerateResource.cache
+S:\dbProject2.0\dbProject2.0\obj\Debug\dbProject2.0.csproj.CoreCompileInputs.cache
+S:\dbProject2.0\dbProject2.0\obj\Debug\dbProject2.0.exe
+S:\dbProject2.0\dbProject2.0\obj\Debug\dbProject2.0.pdb
+S:\dbProject2.0\dbProject2.0\obj\Debug\dbProject2._0.admin_form.resources
+S:\dbProject2.0\dbProject2.0\obj\Debug\dbProject2._0.supplier_form.resources
+S:\dbProject2.0\dbProject2.0\obj\Debug\dbProject2._0.sup_opt_form.resources
+C:\Users\Dell\Desktop\dbProject2.0\dbProject2.0\bin\Debug\dbProject2.0.exe.config
+C:\Users\Dell\Desktop\dbProject2.0\dbProject2.0\bin\Debug\dbProject2.0.exe
+C:\Users\Dell\Desktop\dbProject2.0\dbProject2.0\bin\Debug\dbProject2.0.pdb
+C:\Users\Dell\Desktop\dbProject2.0\dbProject2.0\obj\Debug\dbProject2.0.csproj.AssemblyReference.cache
+C:\Users\Dell\Desktop\dbProject2.0\dbProject2.0\obj\Debug\dbProject2._0.admin_form.resources
+C:\Users\Dell\Desktop\dbProject2.0\dbProject2.0\obj\Debug\dbProject2._0.Form1.resources
+C:\Users\Dell\Desktop\dbProject2.0\dbProject2.0\obj\Debug\dbProject2._0.supplier_form.resources
+C:\Users\Dell\Desktop\dbProject2.0\dbProject2.0\obj\Debug\dbProject2._0.sup_opt_form.resources
+C:\Users\Dell\Desktop\dbProject2.0\dbProject2.0\obj\Debug\dbProject2._0.Properties.Resources.resources
+C:\Users\Dell\Desktop\dbProject2.0\dbProject2.0\obj\Debug\dbProject2.0.csproj.GenerateResource.cache
+C:\Users\Dell\Desktop\dbProject2.0\dbProject2.0\obj\Debug\dbProject2.0.csproj.CoreCompileInputs.cache
+C:\Users\Dell\Desktop\dbProject2.0\dbProject2.0\obj\Debug\dbProject2.0.exe
+C:\Users\Dell\Desktop\dbProject2.0\dbProject2.0\obj\Debug\dbProject2.0.pdb
+C:\Users\Dell\Desktop\dbProject2.0\dbProject2.0\obj\Debug\dbProject2._0.edit_sup_form.resources
+C:\Users\Dell\Desktop\dbProject2.0\dbProject2.0\obj\Debug\dbProject2._0.find_sup_form.resources
+C:\Users\Dell\Desktop\dbProject2.0\dbProject2.0\obj\Debug\dbProject2._0.emp_opt_form.resources
+C:\Users\Dell\Desktop\dbProject2.0\dbProject2.0\obj\Debug\dbProject2._0.add_emp_form.resources
+C:\Users\Dell\Desktop\dbProject2.0\dbProject2.0\obj\Debug\dbProject2._0.edit_emp_form.resources
+C:\Users\Dell\Desktop\dbProject2.0\dbProject2.0\obj\Debug\dbProject2._0.find_emp_form.resources
+C:\Users\Dell\Desktop\dbProject2.0\dbProject2.0\obj\Debug\dbProject2._0.dashboard_form.resources
+C:\Users\lenovo\OneDrive\Documents\Semester 4\DB lab\dbProject3.0\dbProject2.0\dbProject2.0\obj\Debug\dbProject2.0.csproj.AssemblyReference.cache
+C:\Users\lenovo\OneDrive\Documents\Semester 4\DB lab\dbProject3.0\dbProject2.0\dbProject2.0\obj\Debug\dbProject2._0.AddProduct.resources
+C:\Users\lenovo\OneDrive\Documents\Semester 4\DB lab\dbProject3.0\dbProject2.0\dbProject2.0\obj\Debug\dbProject2._0.add_emp_form.resources
+C:\Users\lenovo\OneDrive\Documents\Semester 4\DB lab\dbProject3.0\dbProject2.0\dbProject2.0\obj\Debug\dbProject2._0.admin_form.resources
+C:\Users\lenovo\OneDrive\Documents\Semester 4\DB lab\dbProject3.0\dbProject2.0\dbProject2.0\obj\Debug\dbProject2._0.DeleteProduct.resources
+C:\Users\lenovo\OneDrive\Documents\Semester 4\DB lab\dbProject3.0\dbProject2.0\dbProject2.0\obj\Debug\dbProject2._0.EditProduct.resources
+C:\Users\lenovo\OneDrive\Documents\Semester 4\DB lab\dbProject3.0\dbProject2.0\dbProject2.0\obj\Debug\dbProject2._0.edit_emp_form.resources
+C:\Users\lenovo\OneDrive\Documents\Semester 4\DB lab\dbProject3.0\dbProject2.0\dbProject2.0\obj\Debug\dbProject2._0.edit_sup_form.resources
+C:\Users\lenovo\OneDrive\Documents\Semester 4\DB lab\dbProject3.0\dbProject2.0\dbProject2.0\obj\Debug\dbProject2._0.emp_opt_form.resources
+C:\Users\lenovo\OneDrive\Documents\Semester 4\DB lab\dbProject3.0\dbProject2.0\dbProject2.0\obj\Debug\dbProject2._0.find_emp_form.resources
+C:\Users\lenovo\OneDrive\Documents\Semester 4\DB lab\dbProject3.0\dbProject2.0\dbProject2.0\obj\Debug\dbProject2._0.find_sup_form.resources
+C:\Users\lenovo\OneDrive\Documents\Semester 4\DB lab\dbProject3.0\dbProject2.0\dbProject2.0\obj\Debug\dbProject2._0.Form1.resources
+C:\Users\lenovo\OneDrive\Documents\Semester 4\DB lab\dbProject3.0\dbProject2.0\dbProject2.0\obj\Debug\dbProject2._0.Products.resources
+C:\Users\lenovo\OneDrive\Documents\Semester 4\DB lab\dbProject3.0\dbProject2.0\dbProject2.0\obj\Debug\dbProject2._0.supplier_form.resources
+C:\Users\lenovo\OneDrive\Documents\Semester 4\DB lab\dbProject3.0\dbProject2.0\dbProject2.0\obj\Debug\dbProject2._0.sup_opt_form.resources
+C:\Users\lenovo\OneDrive\Documents\Semester 4\DB lab\dbProject3.0\dbProject2.0\dbProject2.0\obj\Debug\dbProject2._0.Properties.Resources.resources
+C:\Users\lenovo\OneDrive\Documents\Semester 4\DB lab\dbProject3.0\dbProject2.0\dbProject2.0\obj\Debug\dbProject2._0.ViewProducts.resources
+C:\Users\lenovo\OneDrive\Documents\Semester 4\DB lab\dbProject3.0\dbProject2.0\dbProject2.0\obj\Debug\dbProject2.0.csproj.GenerateResource.cache
+C:\Users\lenovo\OneDrive\Documents\Semester 4\DB lab\dbProject3.0\dbProject2.0\dbProject2.0\bin\Debug\dbProject2.0.exe
+C:\Users\lenovo\OneDrive\Documents\Semester 4\DB lab\dbProject3.0\dbProject2.0\dbProject2.0\bin\Debug\dbProject2.0.pdb
+C:\Users\lenovo\OneDrive\Documents\Semester 4\DB lab\dbProject3.0\dbProject2.0\dbProject2.0\obj\Debug\dbProject2._0.dashboard_form.resources
+C:\Users\lenovo\OneDrive\Documents\Semester 4\DB lab\dbProject3.0\dbProject2.0\dbProject2.0\obj\Debug\dbProject2.0.csproj.CoreCompileInputs.cache
+C:\Users\lenovo\OneDrive\Documents\Semester 4\DB lab\dbProject3.0\dbProject2.0\dbProject2.0\obj\Debug\dbProject2.0.exe
+C:\Users\lenovo\OneDrive\Documents\Semester 4\DB lab\dbProject3.0\dbProject2.0\dbProject2.0\obj\Debug\dbProject2.0.pdb
+C:\Users\lenovo\OneDrive\Documents\Semester 4\DB lab\dbProject3.0\dbProject2.0\dbProject2.0\obj\Debug\dbProject2._0.Customers.resources
+C:\Users\lenovo\OneDrive\Documents\Semester 4\DB lab\dbProject3.0\dbProject2.0\dbProject2.0\obj\Debug\dbProject2._0.Reports.resources
+C:\Users\lenovo\OneDrive\Documents\Semester 4\DB lab\dbProject3.0\dbProject2.0\dbProject2.0\obj\Debug\dbProject2._0.Customerledger.resources
+C:\Users\lenovo\OneDrive\Documents\Semester 4\DB lab\dbProject3.0\dbProject2.0\dbProject2.0\obj\Debug\dbProject2._0.EmployeeDashboard.resources
+C:\Users\lenovo\OneDrive\Documents\Semester 4\DB lab\dbProject3.0\dbProject2.0\dbProject2.0\obj\Debug\dbProject2._0.Login.resources
+C:\Users\lenovo\OneDrive\Documents\Semester 4\DB lab\dbProject3.0\dbProject2.0\dbProject2.0\obj\Debug\dbProject2._0.Paymentreceived.resources
+C:\Users\lenovo\OneDrive\Documents\Semester 4\DB lab\dbProject3.0\dbProject2.0\dbProject2.0\obj\Debug\dbProject2._0.Return.resources
+C:\Users\lenovo\OneDrive\Documents\Semester 4\DB lab\dbProject3.0\dbProject2.0\dbProject2.0\obj\Debug\dbProject2._0.Saleproduct.resources
+C:\Users\lenovo\OneDrive\Documents\Semester 4\DB lab\dbProject3.0\dbProject2.0\dbProject2.0\obj\Debug\dbProject2._0.Salesreport.resources
+C:\Users\lenovo\OneDrive\Documents\Semester 4\DB lab\dbProject3.0\dbProject2.0\dbProject2.0\obj\Debug\dbProject2._0.Supplierledger.resources
+C:\Users\lenovo\OneDrive\Documents\Semester 4\DB lab\dbProject3.0\dbProject2.0\dbProject2.0\obj\Debug\dbProject2._0.PaymentGiven.resources
+C:\Users\lenovo\OneDrive\Documents\Semester 4\DB lab\dbProject3.0\dbProject2.0\dbProject2.0\obj\Debug\dbProject2._0.Cashreport.resources
+C:\Users\lenovo\OneDrive\Documents\Semester 4\DB lab\dbProject3.0\dbProject2.0\dbProject2.0\bin\Debug\dbProject2.0.exe.config
+C:\Users\Dell\OneDrive\Desktop\Database clone\WatchManagmentSystem\dbProject2.0\bin\Debug\dbProject2.0.exe.config
+C:\Users\Dell\OneDrive\Desktop\Database clone\WatchManagmentSystem\dbProject2.0\bin\Debug\dbProject2.0.exe
+C:\Users\Dell\OneDrive\Desktop\Database clone\WatchManagmentSystem\dbProject2.0\bin\Debug\dbProject2.0.pdb
+C:\Users\Dell\OneDrive\Desktop\Database clone\WatchManagmentSystem\dbProject2.0\obj\Debug\dbProject2.0.csproj.AssemblyReference.cache
+C:\Users\Dell\OneDrive\Desktop\Database clone\WatchManagmentSystem\dbProject2.0\obj\Debug\dbProject2._0.AddProduct.resources
+C:\Users\Dell\OneDrive\Desktop\Database clone\WatchManagmentSystem\dbProject2.0\obj\Debug\dbProject2._0.add_emp_form.resources
+C:\Users\Dell\OneDrive\Desktop\Database clone\WatchManagmentSystem\dbProject2.0\obj\Debug\dbProject2._0.admin_form.resources
+C:\Users\Dell\OneDrive\Desktop\Database clone\WatchManagmentSystem\dbProject2.0\obj\Debug\dbProject2._0.Cashreport.resources
+C:\Users\Dell\OneDrive\Desktop\Database clone\WatchManagmentSystem\dbProject2.0\obj\Debug\dbProject2._0.Customerledger.resources
+C:\Users\Dell\OneDrive\Desktop\Database clone\WatchManagmentSystem\dbProject2.0\obj\Debug\dbProject2._0.Customers.resources
+C:\Users\Dell\OneDrive\Desktop\Database clone\WatchManagmentSystem\dbProject2.0\obj\Debug\dbProject2._0.dashboard_form.resources
+C:\Users\Dell\OneDrive\Desktop\Database clone\WatchManagmentSystem\dbProject2.0\obj\Debug\dbProject2._0.DeleteProduct.resources
+C:\Users\Dell\OneDrive\Desktop\Database clone\WatchManagmentSystem\dbProject2.0\obj\Debug\dbProject2._0.EditProduct.resources
+C:\Users\Dell\OneDrive\Desktop\Database clone\WatchManagmentSystem\dbProject2.0\obj\Debug\dbProject2._0.edit_emp_form.resources
+C:\Users\Dell\OneDrive\Desktop\Database clone\WatchManagmentSystem\dbProject2.0\obj\Debug\dbProject2._0.edit_sup_form.resources
+C:\Users\Dell\OneDrive\Desktop\Database clone\WatchManagmentSystem\dbProject2.0\obj\Debug\dbProject2._0.EmployeeDashboard.resources
+C:\Users\Dell\OneDrive\Desktop\Database clone\WatchManagmentSystem\dbProject2.0\obj\Debug\dbProject2._0.emp_opt_form.resources
+C:\Users\Dell\OneDrive\Desktop\Database clone\WatchManagmentSystem\dbProject2.0\obj\Debug\dbProject2._0.find_emp_form.resources
+C:\Users\Dell\OneDrive\Desktop\Database clone\WatchManagmentSystem\dbProject2.0\obj\Debug\dbProject2._0.find_sup_form.resources
+C:\Users\Dell\OneDrive\Desktop\Database clone\WatchManagmentSystem\dbProject2.0\obj\Debug\dbProject2._0.Form1.resources
+C:\Users\Dell\OneDrive\Desktop\Database clone\WatchManagmentSystem\dbProject2.0\obj\Debug\dbProject2._0.Login.resources
+C:\Users\Dell\OneDrive\Desktop\Database clone\WatchManagmentSystem\dbProject2.0\obj\Debug\dbProject2._0.PaymentGiven.resources
+C:\Users\Dell\OneDrive\Desktop\Database clone\WatchManagmentSystem\dbProject2.0\obj\Debug\dbProject2._0.Paymentreceived.resources
+C:\Users\Dell\OneDrive\Desktop\Database clone\WatchManagmentSystem\dbProject2.0\obj\Debug\dbProject2._0.Products.resources
+C:\Users\Dell\OneDrive\Desktop\Database clone\WatchManagmentSystem\dbProject2.0\obj\Debug\dbProject2._0.Reports.resources
+C:\Users\Dell\OneDrive\Desktop\Database clone\WatchManagmentSystem\dbProject2.0\obj\Debug\dbProject2._0.Return.resources
+C:\Users\Dell\OneDrive\Desktop\Database clone\WatchManagmentSystem\dbProject2.0\obj\Debug\dbProject2._0.Saleproduct.resources
+C:\Users\Dell\OneDrive\Desktop\Database clone\WatchManagmentSystem\dbProject2.0\obj\Debug\dbProject2._0.Salesreport.resources
+C:\Users\Dell\OneDrive\Desktop\Database clone\WatchManagmentSystem\dbProject2.0\obj\Debug\dbProject2._0.Supplierledger.resources
+C:\Users\Dell\OneDrive\Desktop\Database clone\WatchManagmentSystem\dbProject2.0\obj\Debug\dbProject2._0.supplier_form.resources
+C:\Users\Dell\OneDrive\Desktop\Database clone\WatchManagmentSystem\dbProject2.0\obj\Debug\dbProject2._0.sup_opt_form.resources
+C:\Users\Dell\OneDrive\Desktop\Database clone\WatchManagmentSystem\dbProject2.0\obj\Debug\dbProject2._0.Properties.Resources.resources
+C:\Users\Dell\OneDrive\Desktop\Database clone\WatchManagmentSystem\dbProject2.0\obj\Debug\dbProject2._0.ViewProducts.resources
+C:\Users\Dell\OneDrive\Desktop\Database clone\WatchManagmentSystem\dbProject2.0\obj\Debug\dbProject2.0.csproj.GenerateResource.cache
+C:\Users\Dell\OneDrive\Desktop\Database clone\WatchManagmentSystem\dbProject2.0\obj\Debug\dbProject2.0.csproj.CoreCompileInputs.cache
+C:\Users\Dell\OneDrive\Desktop\Database clone\WatchManagmentSystem\dbProject2.0\obj\Debug\dbProject2.0.exe
+C:\Users\Dell\OneDrive\Desktop\Database clone\WatchManagmentSystem\dbProject2.0\obj\Debug\dbProject2.0.pdb
